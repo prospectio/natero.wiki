@@ -1,1 +1,1 @@
-Welcome to the natero wiki! **BY: MOHAMMED ISRAIL**
+Welcome to the natero wiki!
